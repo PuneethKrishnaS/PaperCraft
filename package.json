@@ -1,0 +1,40 @@
+{
+  "name": "paper-craft-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code-generated cinematic paper-craft animation video engine built on TypeScript, React, Remotion, and FFmpeg",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "themes/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "demo:plan": "tsx apps/studio/src/cli.ts create-demo",
+    "demo:render": "tsx apps/studio/src/cli.ts render examples/telegraph-documentary/project.json",
+    "demo:qc": "tsx apps/studio/src/cli.ts qc examples/telegraph-documentary/project.json",
+    "gallery:html": "tsx scripts/render-object-gallery.tsx",
+    "gallery:png": "bash scripts/screenshot-gallery.sh",
+    "preview": "remotion studio apps/preview/src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "@remotion/renderer": "4.0.242",
+    "@remotion/transitions": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

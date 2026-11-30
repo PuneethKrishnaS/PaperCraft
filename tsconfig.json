@@ -1,0 +1,24 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@papercraft/project-schema": ["packages/project-schema/src/index.ts"],
+      "@papercraft/animation-core": ["packages/animation-core/src/index.ts"],
+      "@papercraft/paper-materials": ["packages/paper-materials/src/index.ts"],
+      "@papercraft/camera-system": ["packages/camera-system/src/index.tsx"],
+      "@papercraft/object-system": ["packages/object-system/src/index.tsx"],
+      "@papercraft/character-system": ["packages/character-system/src/index.tsx"],
+      "@papercraft/timeline": ["packages/timeline/src/index.ts"],
+      "@papercraft/scene-templates": ["packages/scene-templates/src/index.ts"],
+      "@papercraft/audio-engine": ["packages/audio-engine/src/index.ts"],
+      "@papercraft/subtitle-engine": ["packages/subtitle-engine/src/index.ts"],
+      "@papercraft/asset-manager": ["packages/asset-manager/src/index.ts"],
+      "@papercraft/ai-planner": ["packages/ai-planner/src/index.ts"],
+      "@papercraft/render-engine": ["packages/render-engine/src/index.ts"],
+      "@papercraft/qc-engine": ["packages/qc-engine/src/index.ts"],
+      "@papercraft/theme-paper-craft": ["themes/paper-craft/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*", "themes/*/src/**/*", "apps/*/src/**/*", "tests/**/*"]
+}

@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Georgia,42,&H00EAF5FA,&H006DC3F0,&H00181614,&H96181614,0,0,0,0,100,100,0,0,3,2,0,2,64,64,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:05.38,Default,,0,0,0,,For centuries, great mountains\Nand winding rivers kept distant\Ntowns worlds apart.
+Dialogue: 0,0:00:05.62,0:00:10.88,Default,,0,0,0,,A single letter was written by\Nhand, sealed in paper, and\Ncarried mile by slow mile.
+Dialogue: 0,0:00:11.12,0:00:16.38,Default,,0,0,0,,Then came the telegraph—a copper\Nvoice forged from coils, keys,\Nand slender wire.
+Dialogue: 0,0:00:16.62,0:00:21.38,Default,,0,0,0,,With a single tap, an electric\Nspark raced across the horizon\Nin the blink of an eye.
+Dialogue: 0,0:00:21.62,0:00:25.88,Default,,0,0,0,,And for the first time in\Nhistory, human thought outran\Ndistance itself.

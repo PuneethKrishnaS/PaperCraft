@@ -1,0 +1,763 @@
+{
+  "id": "telegraph-documentary",
+  "title": "The Spark Across the Valley: Invention of the Telegraph",
+  "topic": "The Invention of the Telegraph",
+  "version": "1.0.0",
+  "theme": "paper-craft",
+  "paletteId": "historical-documentary",
+  "script": "For centuries, great mountains and winding rivers kept distant towns worlds apart. A single letter was written by hand, sealed in paper, and carried mile by slow mile. Then came the telegraph—a copper voice forged from coils, keys, and slender wire. With a single tap, an electric spark raced across the horizon in the blink of an eye. And for the first time in history, human thought outran distance itself.",
+  "narration": {
+    "language": "en",
+    "wpm": 135,
+    "segments": [
+      {
+        "id": "seg-1",
+        "text": "For centuries, great mountains and winding rivers kept distant towns worlds apart.",
+        "startSec": 0,
+        "endSec": 5.5,
+        "emphasisWords": [
+          "centuries",
+          "mountains",
+          "worlds"
+        ]
+      },
+      {
+        "id": "seg-2",
+        "text": "A single letter was written by hand, sealed in paper, and carried mile by slow mile.",
+        "startSec": 5.5,
+        "endSec": 11,
+        "emphasisWords": [
+          "letter",
+          "sealed",
+          "slow"
+        ]
+      },
+      {
+        "id": "seg-3",
+        "text": "Then came the telegraph—a copper voice forged from coils, keys, and slender wire.",
+        "startSec": 11,
+        "endSec": 16.5,
+        "emphasisWords": [
+          "telegraph",
+          "coils",
+          "wire"
+        ]
+      },
+      {
+        "id": "seg-4",
+        "text": "With a single tap, an electric spark raced across the horizon in the blink of an eye.",
+        "startSec": 16.5,
+        "endSec": 21.5,
+        "emphasisWords": [
+          "tap",
+          "spark",
+          "blink"
+        ]
+      },
+      {
+        "id": "seg-5",
+        "text": "And for the first time in history, human thought outran distance itself.",
+        "startSec": 21.5,
+        "endSec": 26,
+        "emphasisWords": [
+          "history",
+          "thought",
+          "distance"
+        ]
+      }
+    ]
+  },
+  "renderSettings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "format": "mp4",
+    "crf": 18,
+    "subtitleMode": "overlay"
+  },
+  "music": {
+    "trackId": "documentary-warm-strings",
+    "volume": 0.28,
+    "fadeInSec": 1,
+    "fadeOutSec": 1.8,
+    "duckDb": -9
+  },
+  "subtitleStyle": {
+    "fontFamily": "Georgia, \"Noto Sans Kannada\", \"DejaVu Serif\", serif",
+    "fontSize": 42,
+    "position": "bottom",
+    "safeMarginBottom": 150,
+    "textColor": "#FAF5EA",
+    "highlightColor": "#F0C36D",
+    "backgroundColor": "rgba(24, 22, 20, 0.80)",
+    "maxCharsPerLine": 32
+  },
+  "characters": [
+    {
+      "id": "arthur-courier",
+      "name": "Arthur the Courier",
+      "role": "courier",
+      "coatColor": "#4A6572",
+      "trouserColor": "#2A2826",
+      "skinColor": "#F4ECD8",
+      "hairColor": "#6E4B3A",
+      "hatStyle": "bowler",
+      "accessory": "satchel",
+      "heightPx": 215
+    },
+    {
+      "id": "samuel-operator",
+      "name": "Telegraph Operator",
+      "role": "operator",
+      "coatColor": "#6E4B3A",
+      "trouserColor": "#2A2826",
+      "skinColor": "#F4ECD8",
+      "hairColor": "#3A2E25",
+      "hatStyle": "cap",
+      "accessory": "none",
+      "heightPx": 205
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-1-world-before",
+      "template": "EnvironmentRevealScene",
+      "title": "The World Before Instant Communication",
+      "durationSec": 5.5,
+      "emotion": "mystery",
+      "narrationSegment": {
+        "id": "seg-1",
+        "text": "For centuries, great mountains and winding rivers kept distant towns worlds apart.",
+        "startSec": 0,
+        "endSec": 5.5,
+        "emphasisWords": [
+          "centuries",
+          "mountains",
+          "worlds"
+        ]
+      },
+      "visualDescription": "Miniature paper landscape with two distant towns separated by mountains and river.",
+      "visualMetaphor": "Wide paper diorama showing physical barriers between isolated settlements.",
+      "lighting": {
+        "mood": "mysterious-past",
+        "lightAngleDeg": -52,
+        "ambientIntensity": 0.72,
+        "shadowStrength": 0.52,
+        "vignette": 0.5,
+        "warmth": -0.05
+      },
+      "background": {
+        "skyGradient": [
+          "#B8C6CE",
+          "#EFE3CA"
+        ],
+        "paperMaterialId": "warm-parchment",
+        "layers": []
+      },
+      "camera": {
+        "movementType": "pan-horizontal",
+        "parallaxStrength": 1.35,
+        "depthOfField": false,
+        "keyframes": [
+          {
+            "atProgress": 0,
+            "x": -60,
+            "y": 10,
+            "zoom": 1.05,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 5,
+            "easing": "easeInOut"
+          },
+          {
+            "atProgress": 1,
+            "x": 260,
+            "y": -12,
+            "zoom": 1.12,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 5,
+            "easing": "easeInOut"
+          }
+        ]
+      },
+      "objects": [],
+      "characters": [],
+      "timeline": [],
+      "sfx": [
+        {
+          "id": "sfx-1a",
+          "sfxType": "paper-rustle",
+          "atSec": 0.15,
+          "durationSec": 1.2,
+          "volume": 0.65
+        },
+        {
+          "id": "sfx-1b",
+          "sfxType": "whoosh",
+          "atSec": 4.8,
+          "durationSec": 0.7,
+          "volume": 0.45
+        }
+      ],
+      "musicCue": {
+        "intensity": 0.55
+      },
+      "transitionIn": {
+        "type": "cross-fade",
+        "durationSec": 0.4,
+        "direction": "left"
+      },
+      "transitionOut": {
+        "type": "paper-fold",
+        "durationSec": 0.5,
+        "direction": "left"
+      },
+      "subtitle": {
+        "enabled": true
+      },
+      "templateParams": {
+        "kicker": "Chapter I • Distance",
+        "headline": "A Divided World",
+        "leftTown": "Portvale",
+        "rightTown": "Oakridge",
+        "showWire": false
+      }
+    },
+    {
+      "id": "scene-2-the-message",
+      "template": "DocumentScene",
+      "title": "The Message",
+      "durationSec": 5.5,
+      "emotion": "serious",
+      "narrationSegment": {
+        "id": "seg-2",
+        "text": "A single letter was written by hand, sealed in paper, and carried mile by slow mile.",
+        "startSec": 5.5,
+        "endSec": 11,
+        "emphasisWords": [
+          "letter",
+          "sealed",
+          "slow"
+        ]
+      },
+      "visualDescription": "Paper letter written with quill, folded into a wax-sealed envelope, carried by courier.",
+      "visualMetaphor": "Upper tabletop writing & folding juxtaposed with a tiny traveller crossing the valley.",
+      "lighting": {
+        "mood": "warm-invention",
+        "lightAngleDeg": -38,
+        "ambientIntensity": 0.92,
+        "shadowStrength": 0.36,
+        "vignette": 0.32,
+        "warmth": 0.28
+      },
+      "background": {
+        "skyGradient": [
+          "#C9D3D8",
+          "#F2E7D0"
+        ],
+        "paperMaterialId": "cream-cardstock",
+        "layers": []
+      },
+      "camera": {
+        "movementType": "push-in",
+        "parallaxStrength": 1.1,
+        "depthOfField": false,
+        "keyframes": [
+          {
+            "atProgress": 0,
+            "x": -20,
+            "y": 0,
+            "zoom": 1,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "easeInOut"
+          },
+          {
+            "atProgress": 1,
+            "x": 60,
+            "y": 18,
+            "zoom": 1.08,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "easeInOut"
+          }
+        ]
+      },
+      "objects": [],
+      "characters": [
+        {
+          "characterId": "arthur-courier",
+          "fromX": 250,
+          "toX": 540,
+          "fromY": 1320,
+          "toY": 1305,
+          "scale": 0.85,
+          "zDepth": 6,
+          "facing": "right",
+          "action": "carry-letter",
+          "expression": "determined",
+          "lookAt": "right",
+          "startSec": 0.2,
+          "durationSec": 5.1
+        }
+      ],
+      "timeline": [],
+      "sfx": [
+        {
+          "id": "sfx-2a",
+          "sfxType": "quill-write",
+          "atSec": 0.3,
+          "durationSec": 1.8,
+          "volume": 0.72
+        },
+        {
+          "id": "sfx-2b",
+          "sfxType": "paper-fold",
+          "atSec": 2.5,
+          "durationSec": 0.9,
+          "volume": 0.82
+        },
+        {
+          "id": "sfx-2c",
+          "sfxType": "footsteps",
+          "atSec": 3.1,
+          "durationSec": 2.1,
+          "volume": 0.6
+        }
+      ],
+      "musicCue": {
+        "intensity": 0.6
+      },
+      "transitionIn": {
+        "type": "paper-fold",
+        "durationSec": 0.5,
+        "direction": "left"
+      },
+      "transitionOut": {
+        "type": "paper-fold",
+        "durationSec": 0.5,
+        "direction": "left"
+      },
+      "subtitle": {
+        "enabled": true
+      },
+      "templateParams": {
+        "leftTown": "Portvale",
+        "rightTown": "Oakridge"
+      }
+    },
+    {
+      "id": "scene-3-telegraph-reveal",
+      "template": "ObjectAssemblyScene",
+      "title": "The Telegraph Reveal",
+      "durationSec": 5.5,
+      "emotion": "wonder",
+      "narrationSegment": {
+        "id": "seg-3",
+        "text": "Then came the telegraph—a copper voice forged from coils, keys, and slender wire.",
+        "startSec": 11,
+        "endSec": 16.5,
+        "emphasisWords": [
+          "telegraph",
+          "coils",
+          "wire"
+        ]
+      },
+      "visualDescription": "Paper telegraph assembles piece by piece as poles and wires unfold behind it.",
+      "visualMetaphor": "Precision layered mechanism assembling mid-air onto its wooden base.",
+      "lighting": {
+        "mood": "warm-invention",
+        "lightAngleDeg": -38,
+        "ambientIntensity": 0.92,
+        "shadowStrength": 0.36,
+        "vignette": 0.32,
+        "warmth": 0.28
+      },
+      "background": {
+        "skyGradient": [
+          "#D7C7B2",
+          "#F5EAD5"
+        ],
+        "paperMaterialId": "cream-cardstock",
+        "layers": []
+      },
+      "camera": {
+        "movementType": "push-in",
+        "parallaxStrength": 1.15,
+        "depthOfField": false,
+        "keyframes": [
+          {
+            "atProgress": 0,
+            "x": 40,
+            "y": 20,
+            "zoom": 0.96,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "cubicOut"
+          },
+          {
+            "atProgress": 1,
+            "x": 40,
+            "y": 0,
+            "zoom": 1.07,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "cubicOut"
+          }
+        ]
+      },
+      "objects": [],
+      "characters": [],
+      "timeline": [],
+      "sfx": [
+        {
+          "id": "sfx-3a",
+          "sfxType": "object-place",
+          "atSec": 0.4,
+          "durationSec": 0.6,
+          "volume": 0.78
+        },
+        {
+          "id": "sfx-3b",
+          "sfxType": "mechanical-click",
+          "atSec": 1.4,
+          "durationSec": 0.9,
+          "volume": 0.78
+        },
+        {
+          "id": "sfx-3c",
+          "sfxType": "paper-fold",
+          "atSec": 2.6,
+          "durationSec": 1,
+          "volume": 0.7
+        },
+        {
+          "id": "sfx-3d",
+          "sfxType": "telegraph-tick",
+          "atSec": 3.7,
+          "durationSec": 1.4,
+          "volume": 0.85
+        }
+      ],
+      "musicCue": {
+        "intensity": 0.78
+      },
+      "transitionIn": {
+        "type": "paper-fold",
+        "durationSec": 0.5,
+        "direction": "left"
+      },
+      "transitionOut": {
+        "type": "pan-wipe",
+        "durationSec": 0.45,
+        "direction": "left"
+      },
+      "subtitle": {
+        "enabled": true
+      },
+      "templateParams": {
+        "kicker": "Chapter II • The Invention",
+        "headline": "The Electric Telegraph",
+        "leftTown": "Portvale",
+        "rightTown": "Oakridge"
+      }
+    },
+    {
+      "id": "scene-4-the-connection",
+      "template": "DiagramScene",
+      "title": "The Connection",
+      "durationSec": 5,
+      "emotion": "excitement",
+      "narrationSegment": {
+        "id": "seg-4",
+        "text": "With a single tap, an electric spark raced across the horizon in the blink of an eye.",
+        "startSec": 16.5,
+        "endSec": 21.5,
+        "emphasisWords": [
+          "tap",
+          "spark",
+          "blink"
+        ]
+      },
+      "visualDescription": "Signal travels along the paper wire between towns while camera tracks the glowing pulse.",
+      "visualMetaphor": "A radiant golden impulse leaping across mountains and river to light the distant town.",
+      "lighting": {
+        "mood": "dramatic-connection",
+        "lightAngleDeg": -45,
+        "ambientIntensity": 0.8,
+        "shadowStrength": 0.48,
+        "vignette": 0.42,
+        "warmth": 0.18
+      },
+      "background": {
+        "skyGradient": [
+          "#233447",
+          "#6E8899"
+        ],
+        "paperMaterialId": "slate-blue-paper",
+        "layers": []
+      },
+      "camera": {
+        "movementType": "track",
+        "parallaxStrength": 1.3,
+        "depthOfField": false,
+        "keyframes": [
+          {
+            "atProgress": 0,
+            "x": 0,
+            "y": 0,
+            "zoom": 1.24,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "easeInOut",
+            "trackTargetId": "signal-pulse"
+          },
+          {
+            "atProgress": 1,
+            "x": 0,
+            "y": 0,
+            "zoom": 1.28,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 6,
+            "easing": "easeInOut",
+            "trackTargetId": "signal-pulse"
+          }
+        ]
+      },
+      "objects": [],
+      "characters": [
+        {
+          "characterId": "samuel-operator",
+          "fromX": 165,
+          "fromY": 1290,
+          "scale": 0.78,
+          "zDepth": 6,
+          "facing": "right",
+          "action": "operate-key",
+          "expression": "amazed",
+          "lookAt": "right",
+          "startSec": 0,
+          "durationSec": 5
+        }
+      ],
+      "timeline": [],
+      "sfx": [
+        {
+          "id": "sfx-4a",
+          "sfxType": "telegraph-tick",
+          "atSec": 0.2,
+          "durationSec": 0.9,
+          "volume": 0.88
+        },
+        {
+          "id": "sfx-4b",
+          "sfxType": "electric-spark",
+          "atSec": 0.9,
+          "durationSec": 2.8,
+          "volume": 0.85
+        },
+        {
+          "id": "sfx-4c",
+          "sfxType": "whoosh",
+          "atSec": 2.2,
+          "durationSec": 1.2,
+          "volume": 0.55
+        }
+      ],
+      "musicCue": {
+        "intensity": 0.95
+      },
+      "transitionIn": {
+        "type": "pan-wipe",
+        "durationSec": 0.45,
+        "direction": "left"
+      },
+      "transitionOut": {
+        "type": "cross-fade",
+        "durationSec": 0.5,
+        "direction": "out"
+      },
+      "subtitle": {
+        "enabled": true
+      },
+      "templateParams": {
+        "kicker": "Chapter III • Connection",
+        "headline": "Linked in an Instant",
+        "leftTown": "Portvale",
+        "rightTown": "Oakridge"
+      }
+    },
+    {
+      "id": "scene-5-cinematic-ending",
+      "template": "CinematicEndingScene",
+      "title": "Cinematic Ending",
+      "durationSec": 4.5,
+      "emotion": "inspirational",
+      "narrationSegment": {
+        "id": "seg-5",
+        "text": "And for the first time in history, human thought outran distance itself.",
+        "startSec": 21.5,
+        "endSec": 26,
+        "emphasisWords": [
+          "history",
+          "thought",
+          "distance"
+        ]
+      },
+      "visualDescription": "Slow camera pull-out revealing the entire connected miniature paper world.",
+      "visualMetaphor": "Expansive aerial diorama of two glowing towns united by telegraph lines.",
+      "lighting": {
+        "mood": "expansive-dawn",
+        "lightAngleDeg": -26,
+        "ambientIntensity": 0.96,
+        "shadowStrength": 0.32,
+        "vignette": 0.26,
+        "warmth": 0.34
+      },
+      "background": {
+        "skyGradient": [
+          "#9FB4C2",
+          "#F7E7C8"
+        ],
+        "paperMaterialId": "cream-cardstock",
+        "layers": []
+      },
+      "camera": {
+        "movementType": "pull-out",
+        "parallaxStrength": 1.25,
+        "depthOfField": false,
+        "keyframes": [
+          {
+            "atProgress": 0,
+            "x": 240,
+            "y": -15,
+            "zoom": 1.28,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 5,
+            "easing": "cubicOut"
+          },
+          {
+            "atProgress": 1,
+            "x": 150,
+            "y": 10,
+            "zoom": 0.88,
+            "tiltDeg": 0,
+            "rollDeg": 0,
+            "orbitDeg": 0,
+            "focusDepth": 5,
+            "easing": "cubicOut"
+          }
+        ]
+      },
+      "objects": [],
+      "characters": [
+        {
+          "characterId": "arthur-courier",
+          "fromX": 350,
+          "fromY": 1300,
+          "scale": 0.8,
+          "zDepth": 6,
+          "facing": "right",
+          "action": "wave",
+          "expression": "amazed",
+          "lookAt": "camera",
+          "startSec": 0.4,
+          "durationSec": 4
+        }
+      ],
+      "timeline": [],
+      "sfx": [
+        {
+          "id": "sfx-5a",
+          "sfxType": "electric-spark",
+          "atSec": 0.5,
+          "durationSec": 2,
+          "volume": 0.65
+        },
+        {
+          "id": "sfx-5b",
+          "sfxType": "paper-rustle",
+          "atSec": 3.1,
+          "durationSec": 1,
+          "volume": 0.4
+        }
+      ],
+      "musicCue": {
+        "intensity": 0.9
+      },
+      "transitionIn": {
+        "type": "cross-fade",
+        "durationSec": 0.5,
+        "direction": "out"
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationSec": 0,
+        "direction": "left"
+      },
+      "subtitle": {
+        "enabled": true
+      },
+      "templateParams": {
+        "kicker": "Epilogue • 1844",
+        "headline": "The World Connected",
+        "leftTown": "Portvale",
+        "rightTown": "Oakridge"
+      }
+    }
+  ],
+  "renderState": {
+    "status": "completed",
+    "finalOutputPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/output/telegraph-documentary.mp4",
+    "sceneCache": {
+      "scene-1-world-before": {
+        "hash": "cc103623ec4a3dd9",
+        "renderedPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-1-world-before-cc103623ec4a3dd9.mp4",
+        "durationSec": 5.5,
+        "renderedAt": "2026-11-29T05:59:04.453Z"
+      },
+      "scene-2-the-message": {
+        "hash": "34f6e07c40300d72",
+        "renderedPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-2-the-message-34f6e07c40300d72.mp4",
+        "durationSec": 5.5,
+        "renderedAt": "2026-11-29T06:01:46.039Z"
+      },
+      "scene-3-telegraph-reveal": {
+        "hash": "d7581bf3ba1f93f8",
+        "renderedPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-3-telegraph-reveal-d7581bf3ba1f93f8.mp4",
+        "durationSec": 5.5,
+        "renderedAt": "2026-11-29T06:04:53.356Z"
+      },
+      "scene-4-the-connection": {
+        "hash": "358c9561d789f3fd",
+        "renderedPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-4-the-connection-358c9561d789f3fd.mp4",
+        "durationSec": 5,
+        "renderedAt": "2026-11-29T06:06:57.543Z"
+      },
+      "scene-5-cinematic-ending": {
+        "hash": "fecedd89220afe70",
+        "renderedPath": "/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-5-cinematic-ending-fecedd89220afe70.mp4",
+        "durationSec": 4.5,
+        "renderedAt": "2026-11-29T06:08:42.143Z"
+      }
+    }
+  }
+}

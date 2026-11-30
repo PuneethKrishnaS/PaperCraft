@@ -1,0 +1,326 @@
+[
+  {
+    "id": "material:cream-cardstock",
+    "name": "Warm Cream Cardstock",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "cream-cardstock",
+    "tags": [
+      "paper",
+      "texture",
+      "cream-cardstock"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:warm-parchment",
+    "name": "Vintage Parchment",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "warm-parchment",
+    "tags": [
+      "paper",
+      "texture",
+      "warm-parchment"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:vintage-kraft",
+    "name": "Vintage Kraft Brown",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "vintage-kraft",
+    "tags": [
+      "paper",
+      "texture",
+      "vintage-kraft"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:slate-blue-paper",
+    "name": "Muted Slate Blue Paper",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "slate-blue-paper",
+    "tags": [
+      "paper",
+      "texture",
+      "slate-blue-paper"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:deep-navy-card",
+    "name": "Deep Navy Cutout",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "deep-navy-card",
+    "tags": [
+      "paper",
+      "texture",
+      "deep-navy-card"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:terracotta-paper",
+    "name": "Terracotta Cut Paper",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "terracotta-paper",
+    "tags": [
+      "paper",
+      "texture",
+      "terracotta-paper"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:olive-cardstock",
+    "name": "Olive Botanical Cardstock",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "olive-cardstock",
+    "tags": [
+      "paper",
+      "texture",
+      "olive-cardstock"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:charcoal-cutout",
+    "name": "Charcoal Silhouette Paper",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "charcoal-cutout",
+    "tags": [
+      "paper",
+      "texture",
+      "charcoal-cutout"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:gold-foil-paper",
+    "name": "Soft Gold Paper",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "gold-foil-paper",
+    "tags": [
+      "paper",
+      "texture",
+      "gold-foil-paper"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "material:water-vellum",
+    "name": "River Blue Vellum",
+    "category": "material",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "material": "water-vellum",
+    "tags": [
+      "paper",
+      "texture",
+      "water-vellum"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "palette:historical-documentary",
+    "name": "Historical Documentary",
+    "category": "palette",
+    "license": "MIT-Internal",
+    "source": "theme-paper-craft",
+    "tags": [
+      "palette",
+      "documentary",
+      "historical-documentary"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "palette:invention-blueprint",
+    "name": "Invention & Blueprint",
+    "category": "palette",
+    "license": "MIT-Internal",
+    "source": "theme-paper-craft",
+    "tags": [
+      "palette",
+      "documentary",
+      "invention-blueprint"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "palette:warm-archive",
+    "name": "Warm Archive",
+    "category": "palette",
+    "license": "MIT-Internal",
+    "source": "theme-paper-craft",
+    "tags": [
+      "palette",
+      "documentary",
+      "warm-archive"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "palette:midnight-signal",
+    "name": "Midnight Signal",
+    "category": "palette",
+    "license": "MIT-Internal",
+    "source": "theme-paper-craft",
+    "tags": [
+      "palette",
+      "documentary",
+      "midnight-signal"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:town",
+    "name": "Paper town",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "town"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:mountains",
+    "name": "Paper mountains",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "mountains"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:river",
+    "name": "Paper river",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "river"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:tree",
+    "name": "Paper tree",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "tree"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:letter",
+    "name": "Paper letter",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "letter"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:envelope",
+    "name": "Paper envelope",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "envelope"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:telegraph",
+    "name": "Paper telegraph",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "telegraph"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:wire-network",
+    "name": "Paper wire-network",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "wire-network"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:signal-pulse",
+    "name": "Paper signal-pulse",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "signal-pulse"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:map",
+    "name": "Paper map",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "map"
+    ],
+    "version": "1.0.0"
+  },
+  {
+    "id": "object:gear",
+    "name": "Paper gear",
+    "category": "object",
+    "license": "MIT-Internal",
+    "source": "procedural-svg",
+    "tags": [
+      "paper-craft",
+      "gear"
+    ],
+    "version": "1.0.0"
+  }
+]

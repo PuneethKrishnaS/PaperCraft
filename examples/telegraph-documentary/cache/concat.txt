@@ -1,0 +1,5 @@
+file '/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-1-world-before-cc103623ec4a3dd9.mp4'
+file '/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-2-the-message-34f6e07c40300d72.mp4'
+file '/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-3-telegraph-reveal-d7581bf3ba1f93f8.mp4'
+file '/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-4-the-connection-358c9561d789f3fd.mp4'
+file '/home/puneeth/Documents/PaperCraft/examples/telegraph-documentary/cache/scenes/scene-5-cinematic-ending-fecedd89220afe70.mp4'
